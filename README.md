@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Yash Sharma 👋</h1>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com/demo/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Final-year+CSE+student+at+NIT+Delhi;Building+backend+and+data-driven+projects;Exploring+distributed+systems+and+ML" alt="Final-year CSE student building backend and data projects" /></a>
+  <a href="https://github.com/YashSharma27-dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Final-year+CSE+student+at+NIT+Delhi;Building+backend+and+data-driven+projects;Exploring+distributed+systems+and+ML" alt="Final-year CSE student building backend and data projects" /></a>
 </p>
 
 <p align="center">

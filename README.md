@@ -1,47 +1,58 @@
 # Hi there, I'm Yash Sharma 👋
 
-### Final-year B.Tech CSE Student at National Institute of Technology Delhi | Backend Systems & Software Engineering
+### Final-year B.Tech CSE Student at National Institute of Technology Delhi
 
-I build practical projects to learn how software works end-to-end—from user interfaces and APIs to routing logic and data-backed applications. I’m currently focused on strengthening my software engineering, backend, and data skills through hands-on development.
+I build practical software projects end-to-end, from data pipelines and backend APIs to responsive user interfaces. My interests include backend engineering, distributed systems, machine learning, and software reliability.
 
-🌐 [LinkedIn](https://www.linkedin.com/in/yash-sharma-030a60259/) · 📂 [GitHub Repositories](https://github.com/YashSharma27-dev?tab=repositories)
+🌐 [LinkedIn](https://www.linkedin.com/in/yash-sharma-030a60259/) · 📂 [Repositories](https://github.com/YashSharma27-dev?tab=repositories) · 📍 Delhi, India
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack
 
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![NodeJS](https://img.shields.io/badge/node.js-%2343853D.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. [Me-API Playground](https://github.com/YashSharma27-dev/Portfolio_27)
-A full-stack profile and project API with a React frontend and a Node.js/Express backend backed by SQLite.
-* **Key Features:** REST endpoints for profile, projects, skills, work history, health checks, and search.
-* **Tech Stack:** React (Vite), Axios, React Hooks, Node.js, Express, SQLite.
+### 1. [Distributed Weather Data Analytics](https://github.com/YashSharma27-dev/weather-data-analytics)
+A distributed big-data pipeline for real-time and historical weather analytics.
 
-### 2. [LoadBalancer](https://github.com/YashSharma27-dev/LoadBalancer)
-A Node.js/Express load-balancer project exploring traffic distribution across backend nodes.
-* **Key Features:** Consistent hashing with weighted virtual nodes, node health checks, rate limiting, and a browser dashboard with request logs.
-* **Tech Stack:** Node.js, Express, JavaScript.
+- Apache Kafka, PySpark, Hadoop HDFS, and PySpark MLlib
+- Stream processing, anomaly detection, aggregations, forecasting, and a Streamlit dashboard
 
-### 3. [Mess Food Suggestion System](https://github.com/YashSharma27-dev/Mess-food-suggestion-system-with-ML-)
-A Python project exploring mess-food suggestions, complete with an application interface, model notebook, and data files.
+### 2. [Me-API Playground](https://github.com/YashSharma27-dev/Portfolio_27)
+A full-stack profile and project API with a React frontend and an Express backend.
+
+- REST APIs for profile, projects, skills, work history, health checks, and search
+- React, Axios, Node.js, Express, and SQLite
+
+### 3. [Load Balancer](https://github.com/YashSharma27-dev/LoadBalancer)
+A Node.js load-balancer implementation for experimenting with routing and service availability.
+
+- Consistent-hash routing, weighted nodes, health checks, rate limiting, live logs, and a browser dashboard
+- Node.js and Express
+
+### 4. [Mess Food Suggestion System](https://github.com/YashSharma27-dev/Mess-food-suggestion-system-with-ML-)
+A Python-based recommendation project for suggesting mess food using machine-learning concepts.
+
+- Data-driven suggestions, model experimentation, and an application interface
+- Python and Jupyter Notebook
 
 ---
 
-## 🎯 What I’m Working Toward
-* Building robust, maintainable backend services and high-performance APIs.
-* Improving data handling and machine learning model evaluation practices.
-* Writing clean documentation to make projects easily runnable and deployable.
+## 🎯 Current Focus
 
----
+- Building robust, maintainable backend services and APIs
+- Applying distributed systems and big-data tools to real problems
+- Improving machine-learning evaluation and data-processing workflows
+- Strengthening software engineering fundamentals
 
-📫 **I’m currently open to learning opportunities in software engineering, backend development, and data-focused roles.** Let's connect!
+📫 **Open to learning, internship, and entry-level software engineering opportunities.**

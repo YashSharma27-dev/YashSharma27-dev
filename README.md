@@ -7,11 +7,11 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/yash-sharma-030a60259/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="https://github.com/YashSharma27-dev"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit my GitHub" /></a>
-  <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-Profile%20link%20needed-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="https://leetcode.com/u/yashsharma2027_dev/" /></a>
+  <a href="https://leetcode.com/u/yashsharma2027_dev/"><img src="https://img.shields.io/badge/LeetCode-View%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile" /></a>
 </p>
 
 <p align="center">
-  <a href="#about-me">About</a> · <a href="#tech-used-in-my-projects">Tech</a> · <a href="#featured-projects">Projects</a> · <a href="#github-at-a-glance">GitHub stats</a> · <a href="#lets-connect">Contact</a>
+  <a href="#about-me">About</a> · <a href="#tech-used-in-my-projects">Tech</a> · <a href="#featured-projects">Projects</a> · <a href="#github-at-a-glance">GitHub stats</a> · <a href="#leetcode">LeetCode</a> · <a href="#lets-connect">Contact</a>
 </p>
 
 ---
@@ -91,11 +91,19 @@ A Python machine-learning project exploring food suggestions with a model notebo
 
 ## LeetCode
 
-[Open LeetCode](https://leetcode.com/) · I couldn't find a personal LeetCode profile URL in the public GitHub information available to me, so this currently links to the platform.
+<p align="center">
+  <a href="https://leetcode.com/u/yashsharma2027_dev/" target="_blank">
+    <img src="https://leetcard.jacoblin.cool/yashsharma2027_dev?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode stats for yashsharma2027_dev" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/yashsharma2027_dev/">View my LeetCode profile →</a>
+</p>
 
 ## Let's Connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/yash-sharma-030a60259/)
 - 💻 [GitHub repositories](https://github.com/YashSharma27-dev?tab=repositories)
-- 🧩 [LeetCode]([https://leetcode.com/](https://leetcode.com/u/yashsharma2027_dev/)) (personal profile link not yet identified)
+- 🧩 [LeetCode profile](https://leetcode.com/u/yashsharma2027_dev/)
 - 📍 Delhi, India

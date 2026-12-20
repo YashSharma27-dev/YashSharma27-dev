@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/yash-sharma-030a60259/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="https://github.com/YashSharma27-dev"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit my GitHub" /></a>
-  <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-Profile%20link%20needed-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile link not yet identified" /></a>
+  <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-Profile%20link%20needed-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="https://leetcode.com/u/yashsharma2027_dev/" /></a>
 </p>
 
 <p align="center">
@@ -97,5 +97,5 @@ A Python machine-learning project exploring food suggestions with a model notebo
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/yash-sharma-030a60259/)
 - 💻 [GitHub repositories](https://github.com/YashSharma27-dev?tab=repositories)
-- 🧩 [LeetCode](https://leetcode.com/) (personal profile link not yet identified)
+- 🧩 [LeetCode]([https://leetcode.com/](https://leetcode.com/u/yashsharma2027_dev/)) (personal profile link not yet identified)
 - 📍 Delhi, India
